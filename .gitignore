@@ -1,0 +1,60 @@
+# Ignore Python files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ignore virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Ignore IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Ignore build and dist
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Ignore cache
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Ignore logs
+*.log
+logs/
+
+# Ignore temp files
+*.tmp
+*.bak
+*.backup
+temp/
+tmp/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore application data (optional - uncomment if needed)
+# memory/
+# config/user_settings.json
+
+# Ignore distribution packages (but keep structure)
+distributions/
+*.exe
+*.msi
+*.dmg
+
+# Keep important files even if in ignored directories
+!.gitkeep

@@ -1,0 +1,47 @@
+PentaMI - Tất Cả Quyền Được Bảo Lưu
+
+Bản quyền © 2025 [Tên Công Ty/Tác Giả]
+
+Cấp phép và Điều Khoản Sử Dụng
+
+Phần Mềm này được cung cấp "NGUYÊN TRẠNG" mà không có bất kỳ bảo đảm nào, 
+rõ ràng hay ngụ ý, bao gồm nhưng không giới hạn bảo đảm về tính thương mại hay 
+phù hợp cho một mục đích cụ thể.
+
+Tác Giả hoặc những người giữ bản quyền sẽ không chịu trách nhiệm cho bất kỳ 
+yêu cầu bồi thường, thiệt hại hay trách nhiệm pháp lý khác, dù là trong hành động 
+hợp đồng, tội lỗi hay cách khác, phát sinh từ, ngoài, hoặc liên quan đến phần mềm 
+hoặc việc sử dụng hay các giao dịch khác trong phần mềm.
+
+---
+
+Thư Viện Bên Thứ Ba / Third-Party Libraries:
+
+Phần mềm này sử dụng các thư viện mã nguồn mở sau đây:
+
+1. Pygame (pygame.org)
+   - Giấy phép: GNU LGPL 2.1+
+
+2. FastAPI (fastapi.tiangolo.com)
+   - Giấy phép: MIT
+
+3. Pydantic (pydantic-docs.helpmanual.io)
+   - Giấy phép: MIT
+
+4. Requests (requests.readthedocs.io)
+   - Giấy phép: Apache 2.0
+
+5. Uvicorn (www.uvicorn.org)
+   - Giấy phép: BSD
+
+6. PyInstaller (www.pyinstaller.org)
+   - Giấy phép: GPL 2.0+ with exclusion clause
+
+---
+
+Để biết chi tiết đầy đủ về các giấy phép này, vui lòng tham khảo trang web 
+chính thức của từng dự án.
+
+---
+
+Việc sử dụng phần mềm này ngụ ý việc chấp nhận tất cả các điều khoản được đề cập ở trên.

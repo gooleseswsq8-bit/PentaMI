@@ -1,0 +1,49 @@
+{
+  "5": {
+    "url": null,
+    "name": null,
+    "tracking": false,
+    "last_state": null
+  },
+  "9": {
+    "url": null,
+    "name": null,
+    "tracking": false,
+    "last_state": null
+  },
+  "1": {
+    "url": null,
+    "name": null,
+    "tracking": false,
+    "last_state": null
+  },
+  "6": {
+    "url": null,
+    "name": null,
+    "tracking": false,
+    "last_state": null
+  },
+  "4": {
+    "url": "https://www.youtube.com/watch?v=slhI2GJYk1Y",
+    "name": "LINK",
+    "tracking": true,
+    "last_state": {
+      "url": "https://www.youtube.com/watch?v=slhI2GJYk1Y",
+      "title": "(519) YouTube",
+      "timestamp": 1767022913.7827144,
+      "scroll_position": 0
+    }
+  },
+  "2": {
+    "url": "https://www.deepseek.com/",
+    "name": "AIQ",
+    "tracking": false,
+    "last_state": null
+  },
+  "7": {
+    "url": "https://chat.z.ai/",
+    "name": "AIZ",
+    "tracking": false,
+    "last_state": null
+  }
+}
